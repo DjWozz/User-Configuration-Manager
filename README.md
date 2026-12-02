@@ -16,7 +16,7 @@ A User Configuration Manager in Python: a command-line application for managing 
 ## How to run
 
 ```bash
-python user_configuration_manager.py
+python UserConfigManager.py
 ```
 
 The first run creates `settings.json` in the same folder, starting from the default settings.
