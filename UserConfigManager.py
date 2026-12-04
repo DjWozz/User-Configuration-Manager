@@ -70,7 +70,7 @@ def view_settings(settings):
     return setting_str
     
 def save_settings(settings):
-    """Writh the current settings dictionary to 'settings.json'"""
+    """Write the current settings dictionary to 'settings.json'"""
     with open(settings_file, "w", encoding="utf-8") as file:
         json.dump (settings, file, indent=4)
     
@@ -84,7 +84,7 @@ def load_settings():
 
 
 def main():
-    """Runs the interactive menu, changes are saves as soon as they are made."""
+    """Runs the interactive menu, changes are saved as soon as they are made."""
     
     settings = load_settings()
     while True:
